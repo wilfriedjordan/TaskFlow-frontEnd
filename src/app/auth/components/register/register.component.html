@@ -1,0 +1,55 @@
+
+<div class="main flex items-center h-screen min-h-screen">
+  <div class="form flex-1 flex flex-col justify-center items-center pt-6 bg-green-100 h-full">
+    <h3 class="text-3xl font-bold">Rejoignez-nous aujourd'hui</h3>
+    <form class="p-4 w-full flex flex-col gap-8">
+      <div class="flex flex-col gap-6">
+        <div>
+          <label for="username">Nom d'utilisateur <span class="text-red-600 text-sm">*</span></label>
+          <div class="flex gap-1 relative">
+            <img src="svg/person_apron_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" class="absolute top-3 left-2 ">
+            <input type="text" id="username" placeholder="Username..." class="bg-black text-white pl-16 p-3 rounded-xl w-full"/>
+          </div>
+        </div>
+        <div class="flex items-center gap-6 w-full">
+          <div class="w-1/2">
+            <label for="password">Email <span class="text-red-600 text-sm">*</span></label>
+            <div class="flex gap-1 relative">
+              <img src="svg/mark_email_unread_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" class="absolute top-3 left-2 ">
+              <input type="email" id="password" placeholder="Email..." class="bg-black text-white pl-16 p-3 rounded-xl w-full"/>
+            </div>
+          </div>
+          <div class="w-1/2">
+            <label for="password">mot de passe <span class="text-red-600 text-sm">*</span></label>
+            <div class="flex gap-1 relative">
+              <img src="svg/encrypted_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg" class="absolute top-3 left-2 ">
+              <input type="text" id="password" placeholder="Password..." class="bg-black text-white pl-16 p-3 rounded-xl w-full"/>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="">
+        <button type="submit" class="bg-orange-400 text-white p-3 rounded-xl w-full cursor-pointer">S'incrire</button>
+      </div>
+      <div class=" w-full flex items-center justify-center  text-center mb-4">
+        <a href="taskflow/auth" class=" font-bold text-sm">Vous avez déjà un compte ? Connectez-vous</a>
+      </div>
+    </form>
+    <div class="w-full p-4 flex flex-col gap-5 text-center">
+      <p class="font-bold text-xl">Continuer plutot avec </p>
+      <div>
+        <button class="flex items-center w-full bg-blue-500 text-white text-xl rounded-2xl w-full cursor-pointer p-1">
+          <img src="/images/google.png" alt="google" class="w-10 h-10">
+          Google
+        </button>
+      </div>
+      <div>
+        <button class="flex items-center w-full bg-blue-500 text-white text-xl rounded-2xl w-full cursor-pointer p-1">
+          <img src="/images/github.png" alt="google" class="w-10 h-10">
+          GitHub
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="imageBg md:w-1/2 h-screen "></div>
+</div>
